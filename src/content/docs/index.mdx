@@ -1,0 +1,45 @@
+---
+title: "Unit 1 — Assignment"
+description: "Олонлог эгзэ сургууль — 10А ангийн Б.Дүгэрсүрэнгийн тайлан"
+template: splash
+hero:
+  tagline: "Олонлог эгзэ сургууль · 10А анги · Б.Дүгэрсүрэн"
+  image:
+    file: ../../assets/houston.webp
+  actions:
+    - text: "Тайлангийн дэлгэрэнгүй"
+      link: /task/01-inf
+      icon: right-arrow
+    - text: "Starlight баримт"
+      link: https://starlight.astro.build
+      icon: external
+      variant: minimal
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+
+## 🧭 Дараагийн алхам
+
+<CardGrid stagger>
+
+  <Card title="Даалгавар" icon="pencil">
+    <p>
+      <strong>Berimbolo Security</strong> компанийн мэдээллийн технологийн
+      дэд бүтцийг сайжруулах, эрсдэл ба менежментийн үнэлгээ хийх ажлыг гүйцэтгэнэ.
+    </p>
+  </Card>
+
+  <Card title="Шинэ контент нэмэх" icon="add-document">
+    `src/content/docs` хавтсанд Markdown эсвэл MDX файл нэмснээр шинэ хуудас үүснэ.
+  </Card>
+
+  <Card title="Тохиргоо засах" icon="setting">
+    `astro.config.mjs` файл дотор sidebar болон бусад тохиргоог өөрчлөх боломжтой.
+  </Card>
+
+  <Card title="Starlight Docs унших" icon="open-book">
+    Илүү дэлгэрэнгүйг  
+    [Starlight баримтаас](https://starlight.astro.build/) үзнэ үү.
+  </Card>
+
+</CardGrid>
